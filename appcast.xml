@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>OhMyMac Cleaner</title>
     <link>https://github.com/badships/ohmymac-releases/releases</link>
     <description>Most recent OhMyMac Cleaner releases.</description>
     <language>en</language>
+    <item>
+      <title>Version 0.3.0</title>
+      <pubDate>Fri, 11 Dec 2026 14:44:30 +0000</pubDate>
+      <sparkle:version>20261211.1</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/badships/ohmymac-releases/releases/download/v0.3.0-beta.20261211.1/OhMyMacCleaner-0.3.0-20261211.1.dmg" length="14720856" type="application/octet-stream" sparkle:edSignature="6WsFqYkdqghAqOYc1RWgF6JTVgBydUl0v3Yk6TarHTS9XxjOJBr4O5hH+qj8+kVJe81jj+txgx+9pPrMUu/BDQ==" />
+    </item>
   </channel>
 </rss>
